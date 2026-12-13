@@ -1,8 +1,8 @@
 module github.com/emic/fmcsadmin
 
-go 1.26.0
+go 1.27.0
 
-toolchain go1.26.2
+toolchain go1.27.5
 
 require (
 	github.com/golang-jwt/jwt/v5 v5.3.1
