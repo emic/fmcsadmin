@@ -19,5 +19,5 @@ jobs:
         shell: bash
 
       - name: Check workflow files
-        run: actionlint -color
+        run: actionlint -color -ignore 'label "xcode-27" is unknown. .+'
         shell: bash

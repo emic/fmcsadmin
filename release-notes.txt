@@ -3,6 +3,7 @@ fmcsadmin
 This software is distributed under the Apache License, Version 2.0, see LICENSE.txt and NOTICE.txt for more information.
 
 Version: 2.5.0-dev (in development)
+- Add support for macOS 27 Golden Gate.
 - Add support for Windows Server 2025.
 - Built with Go 1.27.
 - [INFO] Drop support for Claris FileMaker Server 2024.
