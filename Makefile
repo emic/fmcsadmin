@@ -1,5 +1,5 @@
 NAME=fmcsadmin
-VERSION=2.4.1-dev
+VERSION=2.5.0-dev
 
 GOCMD=go
 GOBUILD=$(GOCMD) build
