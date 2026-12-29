@@ -35,7 +35,7 @@ jobs:
       run: make dist && cp -p "dist/fmcsadmin-${{ env.fmcsadmin_version }}-macos/fmcsadmin" .
 
     - shell: bash
-      run: echo "goss_commit_hash=5704120d25902119cb1139e04bca3db7742a9f73" >> "$GITHUB_ENV" # v0.4.9
+      run: echo "goss_commit_hash=3ff92c1224f06c3ee08a17bd58f03948d798b392" >> "$GITHUB_ENV" # v0.4.10
 
     - if: runner.os == 'macOS' || runner.os == 'Windows'
       shell: bash
